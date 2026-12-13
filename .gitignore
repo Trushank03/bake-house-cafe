@@ -11,7 +11,7 @@ npm-debug.log*
 .claude/
 .gitconfig
 .gitmodules
-.idea/
+.idea
 .mcp.json
 .profile
 .ripgreprc
